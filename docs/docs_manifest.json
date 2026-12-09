@@ -598,8 +598,8 @@
     "env-vars.md": {
       "original_url": "https://code.claude.com/docs/en/env-vars",
       "original_md_url": "https://code.claude.com/docs/en/env-vars.md",
-      "hash": "80dc9df0399e3d06b2e277f489a46fe36cd561a750bde16995a6ee32fd720f8b",
-      "last_updated": "2026-12-09T02:58:52.519100"
+      "hash": "38445ed6923d027cfcfe0f9b1f26d49b2c16e1c265e985cb8ecf182c61b4cabf",
+      "last_updated": "2026-12-09T15:53:44.446077"
     },
     "errors.md": {
       "original_url": "https://code.claude.com/docs/en/errors",
@@ -808,8 +808,8 @@
     "model-config.md": {
       "original_url": "https://code.claude.com/docs/en/model-config",
       "original_md_url": "https://code.claude.com/docs/en/model-config.md",
-      "hash": "8b1565b2169d60cf49291d9d714093dcb4373207622073abf92016c087f489ec",
-      "last_updated": "2026-12-07T17:45:05.968293"
+      "hash": "3712fbfdeeb4e8602e9c40d46c604100937d135bb83377a8efcee66f8dc0fcaa",
+      "last_updated": "2026-12-09T15:54:03.721664"
     },
     "monitoring-usage.md": {
       "original_url": "https://code.claude.com/docs/en/monitoring-usage",
@@ -1288,8 +1288,8 @@
     "vs-code.md": {
       "original_url": "https://code.claude.com/docs/en/vs-code",
       "original_md_url": "https://code.claude.com/docs/en/vs-code.md",
-      "hash": "30c558973fc0d524697a3103803b7ce5d98b64704bc335cdedd4b772817ea638",
-      "last_updated": "2026-12-09T02:59:54.318293"
+      "hash": "9b7afa5f84f771d01bb25231b960e99dc1438026591a1fcd69df08974f6e971d",
+      "last_updated": "2026-12-09T15:54:47.617098"
     },
     "web-quickstart.md": {
       "original_url": "https://code.claude.com/docs/en/web-quickstart",
@@ -1317,8 +1317,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-09T02:59:56.477904",
-    "fetch_duration_seconds": 117.89861,
+    "last_fetch_completed": "2026-12-09T15:54:49.842186",
+    "fetch_duration_seconds": 120.298018,
     "total_pages_discovered": 219,
     "pages_fetched_successfully": 220,
     "pages_failed": 0,
@@ -1328,7 +1328,7 @@
     "total_files": 219,
     "fetch_tool_version": "3.0"
   },
-  "last_updated": "2026-12-09T02:59:56.477924",
+  "last_updated": "2026-12-09T15:54:49.842225",
   "base_url": "https://raw.githubusercontent.com/aile-dev283/cca-f-study-notes/main/docs/",
   "github_repository": "aile-dev283/cca-f-study-notes",
   "github_ref": "main",
