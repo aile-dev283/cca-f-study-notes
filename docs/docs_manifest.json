@@ -1419,8 +1419,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2027-01-01T19:11:55.214985",
-    "fetch_duration_seconds": 131.546715,
+    "last_fetch_completed": "2027-01-02T01:46:43.923396",
+    "fetch_duration_seconds": 126.120445,
     "total_pages_discovered": 236,
     "pages_fetched_successfully": 237,
     "pages_failed": 0,
@@ -1430,7 +1430,7 @@
     "total_files": 236,
     "fetch_tool_version": "3.0"
   },
-  "last_updated": "2027-01-01T19:11:55.215012",
+  "last_updated": "2027-01-02T01:46:43.923423",
   "base_url": "https://raw.githubusercontent.com/aile-dev283/cca-f-study-notes/main/docs/",
   "github_repository": "aile-dev283/cca-f-study-notes",
   "github_ref": "main",
